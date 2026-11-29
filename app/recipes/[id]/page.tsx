@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { getRecipe, recipes } from "../../data/recipes";
 export function generateStaticParams() {
-    return recipes.map((recipe) => ({ id: recipe.id }));
+    return recipes.map((recipe) => ({ id: String(recipe.id) }));
 }
 export default async function RecipePage({ params }: { params: Promise<{ id: string }> }) {
     const { id } = await params;
