@@ -1,6 +1,5 @@
 import { notFound } from "next/navigation";
 import { getRecipe } from "../../data/recipes";
-export const instant = false;
 export default async function RecipePage({ params }: { params: Promise<{ id: string }> }) {
     const { id } = await params;
     const recipe = getRecipe({ id: Number(id) });
@@ -12,6 +11,9 @@ export default async function RecipePage({ params }: { params: Promise<{ id: str
             <br />
             <br />
             <h1>{recipe.name}</h1>
+            <p>{recipe.cuisine}</p>
+            <hr />
+            <p>{recipe.minutes} mins to prepare</p>
             <br />
             <br />
             <h2>Ingredients</h2>
