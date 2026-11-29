@@ -15,7 +15,8 @@ const geistMono = Geist_Mono({
 export function Navbar() {
   return (
     <nav>
-      <Link href="../Sub-Home">Sub-Home</Link>
+      <Link href="../">Home</Link>
+      <br />
       <hr />
       <Link href="../About">About</Link>
     </nav>
