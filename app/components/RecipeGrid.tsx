@@ -8,7 +8,7 @@ export default function RecipeGrid({ recipes }: { recipes: Recipe[] }) {
     const [query, setQuery] = useState("");
 
     const visible = recipes.filter((recipe) =>
-        (recipe.name + " " + recipe.cuisine)
+        (recipe.name)
             .toLowerCase()
             .includes(query.toLowerCase())
     );

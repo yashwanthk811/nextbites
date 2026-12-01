@@ -14,22 +14,18 @@ const geistMono = Geist_Mono({
 });
 export function Navbar() {
   return (
-    <nav>
+    <nav className="flex items-center gap-[12px]">
       <Link href="../">Home</Link>
-      <br />
-      <hr />
-      <br />
       <Link href="../About">About</Link>
     </nav>
   );
 }
 export function Footer() {
   return (
-    <div>
+    <footer>
       <hr />
-      <br />
       <p className="text-[12px]">Built with ❤️ using Next.js, Typescript and JSX.</p>
-    </div>
+    </footer>
   )
 }
 
@@ -45,9 +41,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-screen flex flex-col">
         <Navbar />
-        {children}
+        <main className="flex-1">{children}</main>
         <Footer />
       </body>
     </html>
