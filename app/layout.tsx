@@ -23,9 +23,19 @@ export function Navbar() {
     </nav>
   );
 }
+export function Footer() {
+  return (
+    <div>
+      <hr />
+      <br />
+      <h5>Built with ❤️ using Next.js, Typescript and JSX.</h5>
+    </div>
+  )
+}
+
 
 export const metadata: Metadata = {
-  title: "NextBites · Quick recipes you'll actually cook",
+  title: "NextBites: Quick recipes you'll actually cook",
   description: "A tiny recipe app built with Next.js.",
 };
 
@@ -38,6 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         <Navbar />
         {children}
+        <Footer />
       </body>
     </html>
   );
