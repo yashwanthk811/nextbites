@@ -28,7 +28,7 @@ export function Footer() {
     <div>
       <hr />
       <br />
-      <p>Built with ❤️ using Next.js, Typescript and JSX.</p>
+      <p className="text-[12px]">Built with ❤️ using Next.js, Typescript and JSX.</p>
     </div>
   )
 }
