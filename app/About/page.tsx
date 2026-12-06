@@ -1,4 +1,4 @@
-export default function renderAboutPage() {
+export default function AboutPage() {
   return (
     <div>
       <h1>
