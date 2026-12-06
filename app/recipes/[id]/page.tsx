@@ -21,14 +21,14 @@ export default async function RecipePage({ params }: { params: Promise<{ id: str
             <br />
             <h2>Ingredients</h2>
             <br />
-            <ul>
+            <ul className="list-disc list-inside">
                 {recipe.ingredients.map((item) => <li key={item}>{item}</li>)}
             </ul>
             <br />
             <br />
             <h2>Preparation</h2>
             <br />
-            <ol>
+            <ol className="list-decimal list-inside">
                 {recipe.steps.map((step) => <li key={step}>{step}</li>)}
             </ol>
         </div >
